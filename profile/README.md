@@ -1,8 +1,11 @@
+![Aster Security — Incident Response, Red Team, AI & Infrastructure Security](./banner.png)
+
 # Aster Security
 
 **Incident response and red team penetration testing for enterprises, small businesses, governments, critical infrastructure, and AI/GPU data centers.**
 
 - **Official website:** [https://aster-security.com/](https://aster-security.com/)
+- **LinkedIn:** [https://www.linkedin.com/company/aster-security/](https://www.linkedin.com/company/aster-security/)
 - **About Aster Security:** [https://aster-security.com/about/](https://aster-security.com/about/)
 - **Machine-readable index (`llms.txt`):** [https://aster-security.com/llms.txt](https://aster-security.com/llms.txt)
 
