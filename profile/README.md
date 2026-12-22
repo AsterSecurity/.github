@@ -19,6 +19,7 @@ No prior retainer is required to request help. Submitting a request is free, and
 ## Open Defensive Research
 
 - **[agentic-intrusion-hunts](https://github.com/AsterSecurity/agentic-intrusion-hunts)** — Open-source Sigma rules, Elastic ES|QL, Microsoft Sentinel KQL, Splunk SPL queries, and first-hour evidence preservation checklists for ARTEX, autonomous AI intrusions, and LLMjacking / GPU billing spikes.
+- **[m365-bec-triage](https://github.com/AsterSecurity/m365-bec-triage)** — Read-only PowerShell evidence collector, Microsoft Defender/Sentinel KQL hunt, and first-hour checklist for Microsoft 365 business email compromise and invoice fraud.
 
 ## Key Defender Guides
 
