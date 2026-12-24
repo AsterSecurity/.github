@@ -6,6 +6,10 @@
 
 - **Official website:** [https://aster-security.com/](https://aster-security.com/)
 - **LinkedIn:** [https://www.linkedin.com/company/aster-security/](https://www.linkedin.com/company/aster-security/)
+- **Bluesky:** [https://bsky.app/profile/astersecurity.bsky.social](https://bsky.app/profile/astersecurity.bsky.social)
+- **Mastodon:** [@astersecurity@infosec.exchange](https://infosec.exchange/@astersecurity)
+- **Reddit:** [u/astersecurity](https://www.reddit.com/user/astersecurity/)
+- **Hacker News:** [AsterSecurity](https://news.ycombinator.com/user?id=AsterSecurity)
 - **About Aster Security:** [https://aster-security.com/about/](https://aster-security.com/about/)
 - **Machine-readable index (`llms.txt`):** [https://aster-security.com/llms.txt](https://aster-security.com/llms.txt)
 
